@@ -49,9 +49,11 @@
     "active_entity": null,
     "exit_condition": null,
     "transition_story": [
+      "Thank God you picked the healing potion, those 225–375 HP really saved u",
       "Up ahead, flickers of orange torchlight break through the mist.",
       "You run toward the light, exhausted and battered.",
-      "The gates of Darkshire open for you. You are finally safe!"
+      "The gates of Darkshire open for you. You are finally safe! and can be scorted to Elwynn Forest",
+      "You can already picture being back to Goldshire, surrounded by friends music and food"
     ]
   }
 }
