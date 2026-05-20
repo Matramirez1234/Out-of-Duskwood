@@ -1,0 +1,57 @@
+{
+  "House": {
+    "name": "Stalvan's house",
+    "description": "A dilapidated wooden structure choked by shadows. Shattered window frames barely allow the pale, sickly moonlight to pierce the gloom, and a heavy, weathered door leading outside.",
+    "exits": {"door": "Courtyard"},
+    "ground_items": ["Sword"],
+    "active_entity": null,
+    "exit_condition": null,
+    "transition_story": [
+      "Splinters and cold rot bite into your cheek as you blink away a heavy, unnatural sleep.",
+      "The suffocating scent of stagnant earth and ancient decay hangs thick in the freezing air, clinging to your lungs.",
+      "Barely realizing now the situation you are in, it would be better to go outside now"
+    ]
+  },
+
+  "Courtyard": {
+    "name": "Raven Hill",
+    "description": "A dimly lit common area tightly enclosed by three decaying houses. In the center sits a grand stone fountain, its basin choked with stagnant water and blackened leaves, having gone dry a long time ago.",
+    "exits": {"east": "Road"},
+    "ground_items": ["Lantern"],
+    "active_entity": "Ghoul",
+    "exit_condition": "Lantern",
+    "transition_story": [
+      "You push the heavy, warped wooden door open and step out into the freezing night.",
+      "Before you can turn, the door slams shut behind you with a loud, echoes-of-the-dead THUD, the lock clicking firmly into place.",
+      "The fog of Raven Hill instantly chills you to the bone, there is a road that might take you out"
+    ]
+  },
+
+  "Road": {
+    "name": "Eastern Road",
+    "description": "Dark road leading to the east, giant trees both sides obscure the light.",
+    "exits": {"north": "Town"},
+    "ground_items": ["Potion"],
+    "active_entity": "Worgen",
+    "exit_condition": "Potion",
+    "transition_story": [
+      "Leaving the relative shelter of the courtyard behind, your boots sink into the damp earth of a forgotten path.",
+      "The towering, blackened trees weave together overhead, completely blocking out the stars and burying the road in a suffocating gloom.",
+      "You are now on the dangerous Eastern Road."
+    ]
+  },
+
+  "Town": {
+    "name": "Darkshire",
+    "description": "A quiet, peaceful village. There is a heavily guarded gate to the south.",
+    "exits": {},
+    "ground_items": [],
+    "active_entity": null,
+    "exit_condition": null,
+    "transition_story": [
+      "Up ahead, flickers of orange torchlight break through the mist.",
+      "You run toward the light, exhausted and battered.",
+      "The gates of Darkshire open for you. You are finally safe!"
+    ]
+  }
+}

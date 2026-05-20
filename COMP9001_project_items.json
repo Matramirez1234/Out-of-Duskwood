@@ -1,0 +1,20 @@
+{
+  "Sword": {
+    "name": "Rusty Iron Sword",
+    "type": "weapon",
+    "description": "A discarded soldier's blade. It's heavily oxidized but still sharp enough."
+  },
+
+  "Lantern": {
+    "name": "Old Lantern",
+    "type": "utility",
+    "description": "An oil lantern. It's unlit, but it might help you see in dark places."
+  },
+
+  "Potion": {
+    "name": "Healt potion",
+    "type": "utility",
+    "description": "A red liquid fills this vial. You never know, better to keep it just in case."
+
+  }
+}

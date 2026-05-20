@@ -1,0 +1,50 @@
+{
+  "Ghoul": {
+    "name": "Plague Spreader",
+    "type": "enemy",
+    "description": "Decaying body, grunting noises and a stench that could kill by itself.",
+    "intro_story": [
+      "A sickening squelch echoes from the darkness.",
+      "A decaying, reanimated corpse drags itself out from behind the broken fountain!",
+      "The Plague Spreader glares at you with hollow, bloodshot eyes."
+    ],
+      "defeat_story": [
+      "You drive your blade straight through the creature's chest.",
+      "It lets out a final gurgling shriek before collapsing into dust.",
+      "The oppressive stench fades. The path is clear."
+    ]
+  },
+
+
+  "Worgen": {
+    "name": "Nightbane Worgen",
+    "type": "npc",
+    "description": "Tainted creature, cursed with fangs and eternal fury for desecrating Elune's gift.",
+    "intro_story": [
+      "A terrifying, primal howl rips through the woods, shaking the very ground.",
+      "A massive, wolf-like bipedal monster leaps down from a giant tree branch!",
+      "The Nightbane Worgen bares its razor-sharp fangs, ready to tear you apart."
+    ],
+    "defeat_story": [
+      "With a desperate swing, your sword slices deep across the beast's flank.",
+      "The Worgen whimpers, falling backward into the thick undergrowth.",
+      "Silence returns to the Eastern Road."
+    ]
+  },
+
+  "Guard": {
+    "name": "Nighwatch Guard",
+    "type": "npc",
+    "description": "Strong man, this guard understands better than anyone what roams in Duskwood.",
+    "intro_story": [
+      "A terrifying, primal howl rips through the woods, shaking the very ground.",
+      "A massive, wolf-like bipedal monster leaps down from a giant tree branch!",
+      "The Nightbane Worgen bares its razor-sharp fangs, ready to tear you apart."
+    ],
+    "defeat_story": [
+      "With a desperate swing, your sword slices deep across the beast's flank.",
+      "The Worgen whimpers, falling backward into the thick undergrowth.",
+      "Silence returns to the Eastern Road."
+    ]
+  }
+}
